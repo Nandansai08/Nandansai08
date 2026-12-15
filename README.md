@@ -3,7 +3,7 @@
 
 <!-- BANNER IMAGE -->
 <p align="center">
-  <img src="assets/banner.png" alt="Nandan's Tech Banner" width="100%" />
+  <img src="assets/banner.svg" alt="Nandan Sai, CSE at IIT (ISM) Dhanbad" width="100%" />
 </p>
 
 <!-- GREETING & TYPING BANNER -->
@@ -75,7 +75,7 @@ Here are the projects that highlight my technical skills, engineering approach, 
 - Built a web application designed to eliminate the complexity of shared group finances.
 - Engineered a **greedy graph algorithm** to optimize settlement transactions, successfully reducing potential transfers from $N \times (N-1)$ down to a maximum of $N-1$ flows.
 - Features JWT authentication, versatile splits (equal, exact, percentage), recurring expenses, and automated settlement plans.
-- 🔗 [GitHub Repository](https://github.com/Nandansai08/NovaSync) | [Live Demo](https://novasync.onrender.com)
+- 🔗 [GitHub Repository](https://github.com/Nandansai08/NovaSync)
 
 ---
 
@@ -111,7 +111,7 @@ Here are the projects that highlight my technical skills, engineering approach, 
 - Built a SaaS platform that transforms life milestones (birthdays, anniversaries) into gorgeous personalized memory websites in minutes.
 - Features a responsive 5-step wizard, interactive timelines, wax-seal letter animations, spinning vinyl music players, and live previews.
 - Integrated **Amazon Bedrock (Claude 3.5 Sonnet)** to generate tailored warm letters and creative poems on the fly.
-- 🔗 [GitHub Repository](https://github.com/Nandansai08/momentsAi) | [Live Demo](https://main.d1b1qnz53c4sbl.amplifyapp.com/)
+- 🔗 [GitHub Repository](https://github.com/Nandansai08/momentsAi)
 
 ---
 
